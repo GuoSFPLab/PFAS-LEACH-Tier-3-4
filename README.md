@@ -9,6 +9,12 @@ Both GUIs implement the same analytical framework: PFAS-LEACH-Analytical (Tier 3
 
 PFAS-LEACH is a decision-support platform for predicting PFAS leaching in source zones, with four model tiers of decreasing complexity. This repository provides the Tier 3 and Tier 4 GUIs. The more detailed PFAS-LEACH-COMP (Tier 1) model represents flow, transport, and transformation in three dimensions ([Guo et al., 2020](https://doi.org/10.1029/2019WR026667); [Zeng & Guo, 2021](https://doi.org/10.1016/j.advwatres.2021.104015)). [PFAS-LEACH-Numerical-1D](https://github.com/GuoSFPLab/PFAS-LEACH-Numerical-1D) (Tier 2), implemented within a modified open-source version of HYDRUS-1D, focuses on one-dimensional vertical leaching ([Zeng et al., 2021](https://doi.org/10.1016/j.jhydrol.2021.127172)). Tiers 1 and 2 are not included in the GUIs distributed here.
 
+## Citation
+
+For the Excel-based GUI and Python-based GUI, please cite the following manuscript as the primary reference for the user interface:
+
+Ma, M., Smith, J., Rowell, L., Zhang, W., Brusseau, M., & Guo, B. (2026). A Graphical User Interface (GUI)-based Framework for Evaluating PFAS Soil-to-Groundwater Leaching and Deriving Site-Specific Soil Screening Levels. *Vadose Zone Journal*, under review.
+
 ## Getting Started
 
 ### Excel-based GUI
