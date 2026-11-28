@@ -39,8 +39,10 @@ The Python-based GUI runs locally in its own desktop window and requires no Exce
 **Windows (x64)**
 
 1. **Download:** [PFAS-LEACH-windows-x64.zip](Python-based%20GUI/PFAS-LEACH-windows-x64.zip?raw=true)
-2. **Requirements:** Windows x64, Microsoft Edge WebView2 Runtime, and Microsoft .NET Framework 4.8.
-3. **First launch:** Extract the entire ZIP to a writable folder (keep the `_internal` folder beside `PFAS-LEACH.exe`), then open `PFAS-LEACH.exe`. Windows SmartScreen may warn because the app is not signed; choose **More info**, then **Run anyway**.
+2. **Requirements:** Windows x64, Microsoft Edge WebView2 Runtime, and Microsoft .NET Framework 4.8 or later. No separate Python installation is required.
+3. **Extract:** Extract the entire ZIP to a writable local folder. The current package contains `PFAS-LEACH.exe` and accompanying documentation and license files; it does not require a separate `_internal` folder.
+4. **Launch:** Open the extracted folder and double-click `PFAS-LEACH.exe`. No separate installer is required. The application opens in its own desktop window; you do not need to open a browser or enter a local address. The first launch may take a few seconds, so wait for the window to appear before launching it again.
+   - Windows SmartScreen may warn because the app is not signed. If you trust this download, choose **More info**, then **Run anyway**.
 
 Refer to the bundled User Guide (click any blue (i) icon or the (?) button in the app).
 
@@ -129,6 +131,7 @@ Tier 3 assumes one-dimensional transport through a homogeneous, uniformly unsatu
 ### Python-based GUI
 
 - **Official releases**
+  - November 28th, 2026: Repackaged the Windows v1.1 download as a single-executable application to address desktop-window startup failures affecting downloaded copies. Updated the Windows launch instructions for the new package.
   - November 25th, 2026: Repackaged the macOS v1.1 download to exclude extraneous `._` metadata files that could cause code-signature verification failures after extraction. Application files, symbolic links, and existing signatures are unchanged.
   - November 2026: Initial release (v1.1). Independent Python implementation of the Tier 3 and Tier 4 analytical framework, distributed as desktop applications for macOS (Apple Silicon) and Windows (x64). Runs locally with no Excel, macros, or separate Python installation. [PFAS-LEACH-Numerical-1D](https://github.com/GuoSFPLab/PFAS-LEACH-Numerical-1D) (Tier 2) is not included in this release.
 
