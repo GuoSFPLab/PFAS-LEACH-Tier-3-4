@@ -39,10 +39,8 @@ The Python-based GUI runs locally in its own desktop window and requires no Exce
 **Windows (x64)**
 
 1. **Download:** [PFAS-LEACH-windows-x64.zip](Python-based%20GUI/PFAS-LEACH-windows-x64.zip?raw=true)
-2. **Requirements:** Windows x64, Microsoft Edge WebView2 Runtime, and Microsoft .NET Framework 4.8 or later. No separate Python installation is required.
-3. **Extract:** Extract the entire ZIP to a writable local folder. The current package contains `PFAS-LEACH.exe` and accompanying documentation and license files; it does not require a separate `_internal` folder.
-4. **Launch:** Open the extracted folder and double-click `PFAS-LEACH.exe`. No separate installer is required. The application opens in its own desktop window; you do not need to open a browser or enter a local address. The first launch may take a few seconds, so wait for the window to appear before launching it again.
-   - Windows SmartScreen may warn because the app is not signed. If you trust this download, choose **More info**, then **Run anyway**.
+2. **Requirements:** Windows x64, Microsoft Edge WebView2 Runtime, and Microsoft .NET Framework 4.8 or later.
+3. **First launch:** Extract the ZIP and double-click `PFAS-LEACH.exe`. If Windows SmartScreen displays a warning, choose **More info**, then **Run anyway**.
 
 Refer to the bundled User Guide (click any blue (i) icon or the (?) button in the app).
 
